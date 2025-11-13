@@ -1,0 +1,45 @@
+
+/* Reset & base */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+body {
+  background: linear-gradient(135deg, #5b247a, #1bcedf);
+  min-height: 100vh; display: flex; justify-content: center; align-items: center; padding: 20px;
+}
+
+/* Auth card */
+.container {
+  background: #fff; padding: 2rem 2.5rem; border-radius: 16px;
+  width: 100%; max-width: 420px; text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+h2 { margin-bottom: 0.8rem; color: #222; }
+p { margin-top: 0.9rem; color: #555; }
+
+form input {
+  width: 100%; padding: 0.9rem; margin: 0.6rem 0;
+  border: 1px solid #ddd; border-radius: 10px; outline: none;
+  transition: border 0.25s ease;
+}
+form input:focus { border-color: #5b247a; }
+
+button {
+  width: 100%; padding: 0.9rem; margin-top: 0.6rem; border: none;
+  border-radius: 10px; color: #fff; font-weight: 600; cursor: pointer;
+  background: linear-gradient(135deg, #5b247a, #1bcedf);
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+button:hover { transform: translateY(-1px); filter: brightness(1.03); }
+
+a { color: #5b247a; text-decoration: none; font-weight: 600; }
+a:hover { text-decoration: underline; }
+
+.msg { color: #e63946; font-size: 0.92rem; margin-top: 0.5rem; }
+
+/* Home */
+.home {
+  background: #fff; padding: 2.4rem; border-radius: 16px; text-align: center;
+  width: 100%; max-width: 480px; box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+.home h2 { color: #222; }
+.home p { color: #555; margin: 0.8rem 0 1.2rem; }
